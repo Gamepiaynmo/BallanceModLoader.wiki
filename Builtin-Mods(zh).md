@@ -1,5 +1,7 @@
 # 自带模组
 
+[English Version](https://github.com/Gamepiaynmo/BallanceModLoader/wiki/Builtin-Mods)
+
 ### New Ball Types
 
 实现了注册新的玩家球种，新的机关，新的辅助道具以及具有新物理参数的路面的接口。有另一个名为Ball Sticky的自带模组注册了一种新的玩家球（粘球），这种球能够爬墙。

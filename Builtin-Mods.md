@@ -1,5 +1,7 @@
 # Built-in Mods
 
+[转到中文](https://github.com/Gamepiaynmo/BallanceModLoader/wiki/Builtin-Mods(zh))
+
 ### New Ball Types
 
 Implement the API of registering new player ball types, new moduls, new auxiliaries and new type of floors. There is a built-in mod called Ball Sticky, providing a new player ball type called Sticky Ball, which allows you to climb walls.
