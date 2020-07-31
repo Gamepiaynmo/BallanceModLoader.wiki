@@ -1,10 +1,3 @@
-<style type="text/css">
-img{
-	text-align: center;
-	margin: 0 auto;
-	zoom: 50%;
-}
-</style>
 
 # Ballance Mod Loader
 
@@ -23,7 +16,7 @@ Ballance Mod Loader (BML)是一个免费、开源的模组制作接口，用于�
 
 在打开游戏之前，请确保Player.exe的兼容性在Windows XP或以上（Windows 7，Windows 8等）。如果安装无误，那么你将在游戏窗口的上方看到BML的信息。
 
-<img src="figures/HelloWorld.png" style="zoom: 50%; text-align: center;" />
+<div style="text-align:center"><img src="figures/HelloWorld.png" /></div>
 
 ### 卸载
 

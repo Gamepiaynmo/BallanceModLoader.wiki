@@ -1,10 +1,3 @@
-<style type="text/css">
-img{
-	text-align: center;
-	margin: 0 auto;
-	zoom: 50%;
-}
-</style>
 
 # Ballance Mod Loader
 
@@ -23,7 +16,7 @@ Go to the Release page and download the latest build (Do not download the dev pa
 
 Before launching the game please check if the compatibility mode of Player.exe is at least Windows XP (Windows 7, Windows 8, etc.). If everything goes well, then you can see the message of BML on the top.
 
-<img src="figures/HelloWorld.png" style="zoom: 50%; text-align: center;" />
+<div style="text-align:center"><img src="figures/HelloWorld.png" /></div>
 
 ### Uninstalling
 
