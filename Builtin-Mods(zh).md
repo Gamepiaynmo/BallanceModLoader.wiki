@@ -6,13 +6,13 @@
 
 实现了注册新的玩家球种，新的机关，新的辅助道具以及具有新物理参数的路面的接口。有另一个名为Ball Sticky的自带模组注册了一种新的玩家球（粘球），这种球能够爬墙。
 
-![](D:/GPIAY/Ballance/BallanceModLoader.wiki/figures/StickyBall.png)
+![](figures/StickyBall.png)
 
 ### BML Moduls
 
 注册了一些新的物理机关。BML提供了一个演示关卡，其中使用了这些机关来构成逻辑。此演示关卡与BML一同发布。
 
-![](D:/GPIAY/Ballance/BallanceModLoader.wiki/figures/NewModuls.png)
+![](figures/NewModuls.png)
 
 ### Dual Ball Control
 
@@ -30,5 +30,5 @@
 
 录制当前最佳的通关路线（HS或者SR），并在玩相同的关卡时以一个半透明球的方式播放。当作弊模式启用时会自动关闭。
 
-![](D:/GPIAY/Ballance/BallanceModLoader.wiki/figures/SpiritTrail.png)
+![](figures/SpiritTrail.png)
 
