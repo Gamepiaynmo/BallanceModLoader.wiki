@@ -23,7 +23,7 @@ Go to the Release page and download the latest build (Do not download the dev pa
 
 Before launching the game please check if the compatibility mode of Player.exe is at least Windows XP (Windows 7, Windows 8, etc.). If everything goes well, then you can see the message of BML on the top.
 
-![](figures\HelloWorld.png)
+<img src="figures/HelloWorld.png" style="zoom: 50%; text-align: center;" />
 
 ### Uninstalling
 
