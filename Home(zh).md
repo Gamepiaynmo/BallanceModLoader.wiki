@@ -24,7 +24,7 @@ Ballance Mod Loader (BML)是一个免费、开源的模组制作接口，用于�
 
 BML提供了一个全新的安装自制地图的方式。之前安装自制地图需要自行重命名并替换原有的关卡文件，安装BML之后只需要将所有自制地图文件放在ModLoader/Maps目录下。在游戏中的关卡选择界面，你可以看到一个三角形的按钮，点击即可进入自制地图选择界面。可以使用上方的搜索框来查找地图（可以使用拼音）。
 
-![](D:/GPIAY/Ballance/BallanceModLoader.wiki/figures/CustomMap.png)
+![](figures/CustomMap.png)
 
 ### 卸载
 
