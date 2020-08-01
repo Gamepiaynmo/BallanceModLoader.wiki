@@ -16,7 +16,7 @@
 
 BML提供了一个“作弊模式”，在开启时才能够使用作弊功能。使用命令/cheat可以打开/关闭作弊模式。当作弊模式开启时，游戏下方会显示一行小字表示作弊模式已开启。
 
-![](D:/GPIAY/Ballance/BallanceModLoader.wiki/figures/CheatMode.png)
+![](figures/CheatMode.png)
 
 一些需要作弊模式才能够使用的命令：
 
@@ -30,7 +30,7 @@ BML提供了一个“作弊模式”，在开启时才能够使用作弊功能�
 
 部分模组有一些可修改的配置选项。在游戏的Options目录中，BML加入了一个Mods按钮。在这里你可以调整所有mod的配置选项，包括绝大部分的快捷键。这里你也可以看到所有已安装mod的信息。注意部分选项需要重启后才能生效。
 
-![](D:/GPIAY/Ballance/BallanceModLoader.wiki/figures/ModOptions.png)
+![](figures/ModOptions.png)
 
 ### 创建辅助道具
 
@@ -38,7 +38,7 @@ BML提供了一个“作弊模式”，在开启时才能够使用作弊功能�
 
 在关卡内，按“M”键（默认按键）不放，就能看到玩家球上方出现了一个箱子：
 
-![](D:/GPIAY/Ballance/BallanceModLoader.wiki/figures/CreateBox.png)
+![](figures/CreateBox.png)
 
 此时使用方向键、右Shift和右Ctrl可以调整箱子的位置。之后松开“M”键，箱子便会物理化，可以与玩家球交互。
 
