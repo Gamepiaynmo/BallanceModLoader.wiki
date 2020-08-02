@@ -4,7 +4,7 @@
 * [Functionalities](https://github.com/Gamepiaynmo/BallanceModLoader/wiki/Functionalities)
 * [Built-in Mods](https://github.com/Gamepiaynmo/BallanceModLoader/wiki/Builtin-Mods)
 * [Modding](https://github.com/Gamepiaynmo/BallanceModLoader/wiki/Modding)
-* API Reference
+* [API Reference](https://github.com/Gamepiaynmo/BallanceModLoader/wiki/API-Reference)
 
 ## 中文版
 
@@ -13,4 +13,4 @@
 * [自带模组](https://github.com/Gamepiaynmo/BallanceModLoader/wiki/Builtin-Mods(zh))
 * [模组开发](https://github.com/Gamepiaynmo/BallanceModLoader/wiki/Modding(zh))
 
-* API文档
+* [API文档](https://github.com/Gamepiaynmo/BallanceModLoader/wiki/API-Reference(zh))
