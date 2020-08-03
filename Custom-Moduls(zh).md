@@ -88,6 +88,7 @@
 ![](figures/ModulStructure.png)
 
 * 在All_P_Rotboard_Wood组下创建两个脚本，名字分别为：P_Rotboard_Wood_Init和P_Rotboard_Wood_MF Script。
+
   * P_Rotboard_Wood_Init脚本将做一些初始化工作，包括获得Ball_Pos_Frame和FixCube的实例。前者指示了当前玩家球的坐标，以便我们在玩家球接近当前机关时激活它。后者会在一些物理化BB中使用。你也可以从其他Ballance机关中拷贝这个脚本。
   * P_Rotboard_Wood_MF Script脚本将根据目前的状态来物理化或者取消物理化当前机关。它将读取CurrentLevel表格的值（行：0，列：4)。这是一个布尔值，含义为当前应进行物理化还是取消物理化工作。
 
@@ -97,7 +98,7 @@
 
 * 最终的脚本如下：
 
-  ![](D:/GPIAY/Ballance/BallanceModLoader.wiki/figures/CustomModul.png)
+  ![](figures/CustomModul.png)
 
 * 保存为P_Rotboard_Wood.nmo并将它放在你的mod文件夹中的3D Entities/PH文件夹下，并在Load消息函数中加入一行代码：
 
