@@ -12,7 +12,7 @@
 
 * 首先给你的新球起个名字。例如其中一个自带模组加入了一个粘球，名为Sticky。那么将球和球碎片物体如下命名：
 
-![](figures/NewBallType1.png)
+  ![](figures/NewBallType1.png)
 
 * 创建一个3D Frame，名为Ball_StickyPieces_Frame。将它的坐标设为（0，0，0），并将所有的球碎片物体设为它的子物体（在层级管理器中）：
 
@@ -85,7 +85,7 @@
 
 * 与自定义玩家球种类似，首先你需要建立机关的模型，然后创建一个名为P_Rotboard_Wood_MF的3D实体，设置所有其他3D实体为它的子物体。然后创建一个名为All_P_Rotboard_Wood的组，将所有其他物体加入其中。之后隐藏所有的3D物体，并为它们设置IC值：
 
-![](figures/ModulStructure.png)
+  ![](figures/ModulStructure.png)
 
 * 在All_P_Rotboard_Wood组下创建两个脚本，名字分别为：P_Rotboard_Wood_Init和P_Rotboard_Wood_MF Script。
 
