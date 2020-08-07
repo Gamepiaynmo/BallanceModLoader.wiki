@@ -1,5 +1,7 @@
 # 地图制作
 
+[English Version](https://github.com/Gamepiaynmo/BallanceModLoader/wiki/Mapping)
+
 这一节将讲述如何使用BML来简化Ballance地图制作。
 
 ### 地图内脚本

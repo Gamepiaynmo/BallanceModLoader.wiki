@@ -1,5 +1,7 @@
 # API Reference
 
+[转到中文](https://github.com/Gamepiaynmo/BallanceModLoader/wiki/API-Reference(zh))
+
 ### Logging
 
 Sometimes you may want to do some logging so that once something goes wrong you can find what is the problem easier.

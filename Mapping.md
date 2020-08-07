@@ -1,5 +1,7 @@
 # Mapping
 
+[转到中文](https://github.com/Gamepiaynmo/BallanceModLoader/wiki/Mapping(zh))
+
 This section talks about how BML help with Ballance mapping.
 
 ### Scripts in Map

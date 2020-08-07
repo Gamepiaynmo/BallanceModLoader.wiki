@@ -1,5 +1,7 @@
 # API文档
 
+[English Version](https://github.com/Gamepiaynmo/BallanceModLoader/wiki/API-Reference)
+
 ### 日志
 
 有时你可能想用日志记录一些信息，以在日后出错时方便排查。
