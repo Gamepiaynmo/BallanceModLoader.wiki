@@ -141,8 +141,6 @@ void ExampleMod::OnPostLoadLevel() {
 
 注册指一些由BML封装好的函数，可以便捷地向游戏添加自定义内容，包括新机关、新球种等。注册功能让你一行C++代码实现添加新机关。
 
-Registering means the encapsulated functions from BML to easily add your own contents into the game, including moduls, ball types, etc. Registering allows you to add new moduls with only one line of C++ code.
-
 ##### 如何注册？
 
 所有注册代码都需要写在模组加载消息中：
